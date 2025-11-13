@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SkillHub — Learn, Grow, Succeed</title>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <!-- SIMPLE TEXT LOGO -->
+      <a href="#home" class="logo">
+        <div class="logo-text">SkillHub</div>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary" href="#contact">Sign Up</a>
+        <button id="navToggle" class="nav-toggle" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left reveal">
+          <h1>Skills that employers actually hire for.</h1>
+          <p class="lead">Short, practical courses with projects — learn at your pace and build a portfolio you're proud of.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#courses">Explore Courses</a>
+            <a class="btn btn-outline" href="#about">How it works</a>
+          </div>
+          <ul class="hero-features">
+            <li>Project-based lessons</li>
+            <li>Mentor feedback</li>
+            <li>Certificate of completion</li>
+          </ul>
+        </div>
+
+        <div class="hero-right reveal">
+          <div class="mockup">
+            <div class="mockup-header">Course: Web Development Basics</div>
+            <div class="mockup-body">
+              <div class="mock-row"></div>
+              <div class="mock-row short"></div>
+              <div class="mock-row"></div>
+              <div class="mock-badges">
+                <span class="badge">Beginner</span>
+                <span class="badge">3.5 hrs</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- ⭐ COURSE OVERVIEW ADDED HERE -->
+          <div class="course-overview reveal">
+            <h3>Course Overview</h3>
+            <ul>
+              <li>• Learn HTML, CSS & JavaScript fundamentals</li>
+              <li>• Build your first responsive webpage</li>
+              <li>• Hands-on practice with 3 mini projects</li>
+              <li>• Beginner friendly lessons</li>
+            </ul>
+          </div>
+          <!-- ⭐ END -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="spaced">
+      <div class="container narrow reveal">
+        <h2>About SkillHub</h2>
+        <p class="muted">SkillHub focuses on short, hands-on courses that let you build real projects. Clear lessons, practical tasks, and helpful feedback — so learning is fast and useful.</p>
+      </div>
+    </section>
+
+    <!-- COURSES -->
+    <section id="courses" class="spaced alt">
+      <div class="container">
+        <h2 class="reveal">Featured Courses</h2>
+        <div class="grid courses-grid">
+
+          <article class="course-card reveal">
+            <div class="course-icon">💻</div>
+            <h3>Web Development Basics</h3>
+            <p>HTML, CSS & JavaScript — build your first responsive site.</p>
+            <a class="btn btn-small" href="#">Learn More</a>
+          </article>
+
+          <article class="course-card reveal">
+            <div class="course-icon">📊</div>
+            <h3>Intro to Data Science</h3>
+            <p>Data analysis and visualization with practical examples.</p>
+            <a class="btn btn-small" href="#">Learn More</a>
+          </article>
+
+          <article class="course-card reveal">
+            <div class="course-icon">🎨</div>
+            <h3>UI/UX Essentials</h3>
+            <p>Design principles and prototyping for beginners.</p>
+            <a class="btn btn-small" href="#">Learn More</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="spaced">
+      <div class="container narrow">
+        <h2 class="reveal">What learners say</h2>
+        <div class="grid testimonials-grid">
+
+          <blockquote class="testimonial reveal">
+            “Clear lessons and practical tasks — helped me get started quickly.”
+            <cite>— A. Sharma</cite>
+          </blockquote>
+
+          <blockquote class="testimonial reveal">
+            “Friendly pace and well-structured content.”
+            <cite>— R. Patel</cite>
+          </blockquote>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="spaced alt">
+      <div class="container narrow reveal">
+        <h2>Contact / Join</h2>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-row">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" id="name" required>
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" id="email" required>
+            </label>
+          </div>
+
+          <label>
+            <span>Message</span>
+            <textarea name="message" id="message" rows="4"></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Send</button>
+            <p id="formMsg" class="form-msg"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>© <span id="year"></span> SkillHub • All rights reserved</small>
+      <nav class="footer-nav">
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
